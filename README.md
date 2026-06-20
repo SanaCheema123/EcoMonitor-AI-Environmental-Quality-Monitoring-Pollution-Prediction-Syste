@@ -1,4 +1,5 @@
 # 🌍 EcoMonitor AI: Environmental Quality Monitoring & Pollution Prediction System
+[screen-capture.webm](https://github.com/user-attachments/assets/0681c03a-4543-4fdf-8402-7d7de4558220)
 
 ## 📌 Project Overview
 
