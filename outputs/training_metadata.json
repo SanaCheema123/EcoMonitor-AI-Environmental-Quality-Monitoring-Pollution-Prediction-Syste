@@ -1,0 +1,19 @@
+{
+    "best_classifier": "Random Forest Classifier",
+    "classification_accuracy": 0.8375,
+    "best_regressor": "Random Forest Regressor",
+    "regression_r2": 0.9018,
+    "feature_columns": [
+        "location",
+        "latitude",
+        "longitude",
+        "temperature",
+        "humidity",
+        "pm2_5",
+        "pm10",
+        "no2",
+        "so2",
+        "co",
+        "o3"
+    ]
+}
